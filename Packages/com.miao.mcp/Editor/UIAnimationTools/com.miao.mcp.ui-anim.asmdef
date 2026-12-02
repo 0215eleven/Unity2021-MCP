@@ -1,0 +1,20 @@
+{
+  "name": "com.miao.mcp.ui-anim",
+  "rootNamespace": "com.MiAO.MCP.UIAnim",
+  "references": [
+    "com.MiAO.MCP.Runtime",
+    "com.MiAO.MCP.Common",
+    "com.MiAO.MCP.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,21 @@
+{
+  "name": "com.miao.mcp.plot-timeline",
+  "rootNamespace": "com.MiAO.MCP.PlotTimeline",
+  "references": [
+    "com.MiAO.MCP.Runtime",
+    "com.MiAO.MCP.Common",
+    "com.MiAO.MCP.Editor",
+    "Unity.Timeline"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
