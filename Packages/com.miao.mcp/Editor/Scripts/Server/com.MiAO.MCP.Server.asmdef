@@ -1,0 +1,20 @@
+{
+    "name": "com.MiAO.MCP.Server",
+    "rootNamespace": "com.MiAO.MCP.Server",
+    "references": [
+        "com.MiAO.MCP.Common"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "ReflectorNet.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

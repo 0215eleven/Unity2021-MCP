@@ -1,0 +1,22 @@
+{
+  "name": "com.miao.mcp.essential",
+  "rootNamespace": "com.MiAO.MCP.Essential",
+  "references": [
+    "com.MiAO.MCP.Runtime",
+    "com.MiAO.MCP.Common",
+    "com.MiAO.MCP.Editor",
+    "Unity.Timeline",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

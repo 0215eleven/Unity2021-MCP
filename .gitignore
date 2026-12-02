@@ -1,0 +1,11 @@
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+[Bb]in/
+[Oo]bj/
+[Bb]in~/
+[Oo]bj~/
+.env
+.mcp.json
+*.log

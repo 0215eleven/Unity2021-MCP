@@ -1,0 +1,31 @@
+{
+    "name": "com.miao.mcp",
+    "version": "1.0.2",
+    "displayName": "Unity MCP Hub (Core Framework)",
+    "description": "Unity MCP Hub provides the core framework for Model Context Protocol integration with Unity Editor. Includes MCP communication, tool injection system, and package bootstrap functionality. Install tool packages separately to add specific functionality.",
+    "unity": "2021.3",
+    "keywords": [
+        "mcp",
+        "model context protocol", 
+        "editor",
+        "automation",
+        "ai"
+    ],
+    "author": {
+        "name": "MiAO",
+        "email": "ai@miao.company"
+    },
+    "license": "Apache-2.0",
+    "contributors": [
+        {
+            "name": "Ivan Murzak",
+            "role": "Original Author"
+        },
+        {
+            "name": "MiAO", 
+            "email": "ai@miao.company",
+            "role": "Modifications and Extensions"
+        }
+    ],
+    "dependencies": {}
+}

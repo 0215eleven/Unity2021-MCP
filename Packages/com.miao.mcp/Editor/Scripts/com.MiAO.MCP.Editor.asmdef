@@ -1,0 +1,24 @@
+{
+    "name": "com.MiAO.MCP.Editor",
+    "rootNamespace": "com.MiAO.MCP.Editor",
+    "references": [
+        "com.MiAO.MCP.Runtime",
+        "com.MiAO.MCP.Common",
+        "Microsoft.CodeAnalysis.Analyzers_Unity",
+        "Unity.Timeline",
+        "Unity.Timeline.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        "ReflectorNet.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
